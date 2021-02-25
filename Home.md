@@ -1,2 +1,2 @@
 ER-Diagramm
-https://am3pap007files.storage.live.com/y4mQYfUm7boGmLcA6QREmvsL98_9zLVyEC5P8P6yneOWAHvNw3L424ps47actIXV0lItgLd4i9KhWxcemyNeM4GzeaK4H5J1CSkSfLXi45HlgT4JZeScTnVlGJcI1VCPpt0i-Oui-f3PUXu5o_nWRdoh-iVrmW7xWk53KbNO1rUXFt4TTQFfe51otJdK2xeykJr?width=827&height=583&cropmode=none
+<img src="https://am3pap007files.storage.live.com/y4mQYfUm7boGmLcA6QREmvsL98_9zLVyEC5P8P6yneOWAHvNw3L424ps47actIXV0lItgLd4i9KhWxcemyNeM4GzeaK4H5J1CSkSfLXi45HlgT4JZeScTnVlGJcI1VCPpt0i-Oui-f3PUXu5o_nWRdoh-iVrmW7xWk53KbNO1rUXFt4TTQFfe51otJdK2xeykJr?width=827&height=583&cropmode=none" width="827" height="583" />
